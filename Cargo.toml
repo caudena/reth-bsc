@@ -16,62 +16,62 @@ name = "reth-bsc"
 path = "src/main.rs"
 
 [dependencies]
-reth = { git = "https://github.com/bnb-chain/reth.git", tag = "v0.1.4" }
-reth-cli = { git = "https://github.com/bnb-chain/reth.git", tag = "v0.1.4" }
-reth-cli-commands = { git = "https://github.com/bnb-chain/reth.git", tag = "v0.1.4" }
-reth-basic-payload-builder = { git = "https://github.com/bnb-chain/reth.git", tag = "v0.1.4" }
-reth-db = { git = "https://github.com/bnb-chain/reth.git", tag = "v0.1.4" }
-reth-engine-local = { git = "https://github.com/bnb-chain/reth.git", tag = "v0.1.4" }
-reth-engine-tree = { git = "https://github.com/bnb-chain/reth.git", tag = "v0.1.4" }
-reth-node-builder = { git = "https://github.com/bnb-chain/reth.git", tag = "v0.1.4" }
-reth-chainspec = { git = "https://github.com/bnb-chain/reth.git", tag = "v0.1.4" }
-reth-cli-util = { git = "https://github.com/bnb-chain/reth.git", tag = "v0.1.4" }
-reth-discv4 = { git = "https://github.com/bnb-chain/reth.git", tag = "v0.1.4", features = [
+reth = { git = "https://github.com/caudena/reth_for_BSC.git", rev = "3f88cf75a640838e5dd6a954979eeac776e21e27" }
+reth-cli = { git = "https://github.com/caudena/reth_for_BSC.git", rev = "3f88cf75a640838e5dd6a954979eeac776e21e27" }
+reth-cli-commands = { git = "https://github.com/caudena/reth_for_BSC.git", rev = "3f88cf75a640838e5dd6a954979eeac776e21e27" }
+reth-basic-payload-builder = { git = "https://github.com/caudena/reth_for_BSC.git", rev = "3f88cf75a640838e5dd6a954979eeac776e21e27" }
+reth-db = { git = "https://github.com/caudena/reth_for_BSC.git", rev = "3f88cf75a640838e5dd6a954979eeac776e21e27" }
+reth-engine-local = { git = "https://github.com/caudena/reth_for_BSC.git", rev = "3f88cf75a640838e5dd6a954979eeac776e21e27" }
+reth-engine-tree = { git = "https://github.com/caudena/reth_for_BSC.git", rev = "3f88cf75a640838e5dd6a954979eeac776e21e27" }
+reth-node-builder = { git = "https://github.com/caudena/reth_for_BSC.git", rev = "3f88cf75a640838e5dd6a954979eeac776e21e27" }
+reth-chainspec = { git = "https://github.com/caudena/reth_for_BSC.git", rev = "3f88cf75a640838e5dd6a954979eeac776e21e27" }
+reth-cli-util = { git = "https://github.com/caudena/reth_for_BSC.git", rev = "3f88cf75a640838e5dd6a954979eeac776e21e27" }
+reth-discv4 = { git = "https://github.com/caudena/reth_for_BSC.git", rev = "3f88cf75a640838e5dd6a954979eeac776e21e27", features = [
     "test-utils",
 ] }
-reth-engine-primitives = { git = "https://github.com/bnb-chain/reth.git", tag = "v0.1.4" }
-reth-ethereum-forks = { git = "https://github.com/bnb-chain/reth.git", tag = "v0.1.4", features = [
+reth-engine-primitives = { git = "https://github.com/caudena/reth_for_BSC.git", rev = "3f88cf75a640838e5dd6a954979eeac776e21e27" }
+reth-ethereum-forks = { git = "https://github.com/caudena/reth_for_BSC.git", rev = "3f88cf75a640838e5dd6a954979eeac776e21e27", features = [
     "serde",
 ] }
-reth-ethereum-payload-builder = { git = "https://github.com/bnb-chain/reth.git", tag = "v0.1.4" }
-reth-payload-builder-primitives = { git = "https://github.com/bnb-chain/reth.git", tag = "v0.1.4" }
-reth-chain-state = { git = "https://github.com/bnb-chain/reth.git", tag = "v0.1.4" }
-reth-ethereum-primitives = { git = "https://github.com/bnb-chain/reth.git", tag = "v0.1.4" }
-reth-eth-wire = { git = "https://github.com/bnb-chain/reth.git", tag = "v0.1.4" }
-reth-eth-wire-types = { git = "https://github.com/bnb-chain/reth.git", tag = "v0.1.4" }
-reth-errors = { git = "https://github.com/bnb-chain/reth.git", tag = "v0.1.4" }
-reth-evm = { git = "https://github.com/bnb-chain/reth.git", tag = "v0.1.4" }
-reth-evm-ethereum = { git = "https://github.com/bnb-chain/reth.git", tag = "v0.1.4" }
-reth-execution-types = { git = "https://github.com/bnb-chain/reth.git", tag = "v0.1.4" }
-reth-ipc = { git = "https://github.com/bnb-chain/reth.git", tag = "v0.1.4" }
-reth-metrics = { git = "https://github.com/bnb-chain/reth.git", tag = "v0.1.4" }
-reth-node-core = { git = "https://github.com/bnb-chain/reth.git", tag = "v0.1.4" }
-reth-revm = { git = "https://github.com/bnb-chain/reth.git", tag = "v0.1.4" }
-reth-network = { git = "https://github.com/bnb-chain/reth.git", tag = "v0.1.4", features = [
+reth-ethereum-payload-builder = { git = "https://github.com/caudena/reth_for_BSC.git", rev = "3f88cf75a640838e5dd6a954979eeac776e21e27" }
+reth-payload-builder-primitives = { git = "https://github.com/caudena/reth_for_BSC.git", rev = "3f88cf75a640838e5dd6a954979eeac776e21e27" }
+reth-chain-state = { git = "https://github.com/caudena/reth_for_BSC.git", rev = "3f88cf75a640838e5dd6a954979eeac776e21e27" }
+reth-ethereum-primitives = { git = "https://github.com/caudena/reth_for_BSC.git", rev = "3f88cf75a640838e5dd6a954979eeac776e21e27" }
+reth-eth-wire = { git = "https://github.com/caudena/reth_for_BSC.git", rev = "3f88cf75a640838e5dd6a954979eeac776e21e27" }
+reth-eth-wire-types = { git = "https://github.com/caudena/reth_for_BSC.git", rev = "3f88cf75a640838e5dd6a954979eeac776e21e27" }
+reth-errors = { git = "https://github.com/caudena/reth_for_BSC.git", rev = "3f88cf75a640838e5dd6a954979eeac776e21e27" }
+reth-evm = { git = "https://github.com/caudena/reth_for_BSC.git", rev = "3f88cf75a640838e5dd6a954979eeac776e21e27" }
+reth-evm-ethereum = { git = "https://github.com/caudena/reth_for_BSC.git", rev = "3f88cf75a640838e5dd6a954979eeac776e21e27" }
+reth-execution-types = { git = "https://github.com/caudena/reth_for_BSC.git", rev = "3f88cf75a640838e5dd6a954979eeac776e21e27" }
+reth-ipc = { git = "https://github.com/caudena/reth_for_BSC.git", rev = "3f88cf75a640838e5dd6a954979eeac776e21e27" }
+reth-metrics = { git = "https://github.com/caudena/reth_for_BSC.git", rev = "3f88cf75a640838e5dd6a954979eeac776e21e27" }
+reth-node-core = { git = "https://github.com/caudena/reth_for_BSC.git", rev = "3f88cf75a640838e5dd6a954979eeac776e21e27" }
+reth-revm = { git = "https://github.com/caudena/reth_for_BSC.git", rev = "3f88cf75a640838e5dd6a954979eeac776e21e27" }
+reth-network = { git = "https://github.com/caudena/reth_for_BSC.git", rev = "3f88cf75a640838e5dd6a954979eeac776e21e27", features = [
     "test-utils",
 ] }
-reth-network-p2p = { git = "https://github.com/bnb-chain/reth.git", tag = "v0.1.4" }
-reth-network-api = { git = "https://github.com/bnb-chain/reth.git", tag = "v0.1.4" }
-reth-node-ethereum = { git = "https://github.com/bnb-chain/reth.git", tag = "v0.1.4", features = [
+reth-network-p2p = { git = "https://github.com/caudena/reth_for_BSC.git", rev = "3f88cf75a640838e5dd6a954979eeac776e21e27" }
+reth-network-api = { git = "https://github.com/caudena/reth_for_BSC.git", rev = "3f88cf75a640838e5dd6a954979eeac776e21e27" }
+reth-node-ethereum = { git = "https://github.com/caudena/reth_for_BSC.git", rev = "3f88cf75a640838e5dd6a954979eeac776e21e27", features = [
     "test-utils",
 ] }
-reth-network-peers = { git = "https://github.com/bnb-chain/reth.git", tag = "v0.1.4" }
-reth-payload-primitives = { git = "https://github.com/bnb-chain/reth.git", tag = "v0.1.4" }
-reth-ethereum-engine-primitives = { git = "https://github.com/bnb-chain/reth.git", tag = "v0.1.4" }
+reth-network-peers = { git = "https://github.com/caudena/reth_for_BSC.git", rev = "3f88cf75a640838e5dd6a954979eeac776e21e27" }
+reth-payload-primitives = { git = "https://github.com/caudena/reth_for_BSC.git", rev = "3f88cf75a640838e5dd6a954979eeac776e21e27" }
+reth-ethereum-engine-primitives = { git = "https://github.com/caudena/reth_for_BSC.git", rev = "3f88cf75a640838e5dd6a954979eeac776e21e27" }
 reth-primitives-traits = { git = "https://github.com/bnb-chain/reth-core.git", branch = "v0.3.1-v2", default-features = false }
 reth-codecs = { git = "https://github.com/bnb-chain/reth-core.git", branch = "v0.3.1-v2" }
-reth-provider = { git = "https://github.com/bnb-chain/reth.git", tag = "v0.1.4", features = [
+reth-provider = { git = "https://github.com/caudena/reth_for_BSC.git", rev = "3f88cf75a640838e5dd6a954979eeac776e21e27", features = [
     "test-utils",
 ] }
-reth-rpc-eth-api = { git = "https://github.com/bnb-chain/reth.git", tag = "v0.1.4" }
-reth-rpc-eth-types = { git = "https://github.com/bnb-chain/reth.git", tag = "v0.1.4" }
-reth-rpc-convert = { git = "https://github.com/bnb-chain/reth.git", tag = "v0.1.4" }
-reth-rpc-engine-api = { git = "https://github.com/bnb-chain/reth.git", tag = "v0.1.4" }
-reth-rpc-server-types = { git = "https://github.com/bnb-chain/reth.git", tag = "v0.1.4" }
-reth-trie-common = { git = "https://github.com/bnb-chain/reth.git", tag = "v0.1.4" }
-reth-trie-db = { git = "https://github.com/bnb-chain/reth.git", tag = "v0.1.4" }
-reth-tasks = { git = "https://github.com/bnb-chain/reth.git", tag = "v0.1.4" }
-reth-transaction-pool = { git = "https://github.com/bnb-chain/reth.git", tag = "v0.1.4" }
+reth-rpc-eth-api = { git = "https://github.com/caudena/reth_for_BSC.git", rev = "3f88cf75a640838e5dd6a954979eeac776e21e27" }
+reth-rpc-eth-types = { git = "https://github.com/caudena/reth_for_BSC.git", rev = "3f88cf75a640838e5dd6a954979eeac776e21e27" }
+reth-rpc-convert = { git = "https://github.com/caudena/reth_for_BSC.git", rev = "3f88cf75a640838e5dd6a954979eeac776e21e27" }
+reth-rpc-engine-api = { git = "https://github.com/caudena/reth_for_BSC.git", rev = "3f88cf75a640838e5dd6a954979eeac776e21e27" }
+reth-rpc-server-types = { git = "https://github.com/caudena/reth_for_BSC.git", rev = "3f88cf75a640838e5dd6a954979eeac776e21e27" }
+reth-trie-common = { git = "https://github.com/caudena/reth_for_BSC.git", rev = "3f88cf75a640838e5dd6a954979eeac776e21e27" }
+reth-trie-db = { git = "https://github.com/caudena/reth_for_BSC.git", rev = "3f88cf75a640838e5dd6a954979eeac776e21e27" }
+reth-tasks = { git = "https://github.com/caudena/reth_for_BSC.git", rev = "3f88cf75a640838e5dd6a954979eeac776e21e27" }
+reth-transaction-pool = { git = "https://github.com/caudena/reth_for_BSC.git", rev = "3f88cf75a640838e5dd6a954979eeac776e21e27" }
 
 revm = "38.0.0"
 revm-database = "13.0.0"
@@ -190,6 +190,12 @@ libc = "0.2"
 [features]
 default = ["jemalloc"]
 jemalloc = ["dep:tikv-jemallocator", "reth/jemalloc"]
+jemalloc-prof = [
+    "jemalloc",
+    "tikv-jemallocator?/profiling",
+    "reth/jemalloc-prof",
+]
+jemalloc-symbols = ["jemalloc-prof", "reth/jemalloc-symbols"]
 dev = ["reth-cli-commands/arbitrary", "reth/dev", "revm/dev"]
 asm-keccak = [
     "reth/asm-keccak",
@@ -263,10 +269,10 @@ strip = false
 
 [dev-dependencies]
 metrics-exporter-prometheus = { version = "0.18.3", default-features = false }
-reth-rpc = { git = "https://github.com/bnb-chain/reth.git", tag = "v0.1.4" }
+reth-rpc = { git = "https://github.com/caudena/reth_for_BSC.git", rev = "3f88cf75a640838e5dd6a954979eeac776e21e27" }
 criterion = "0.5"
 uuid = { version = "1", features = ["v4"] }
-reth-transaction-pool = { git = "https://github.com/bnb-chain/reth.git", tag = "v0.1.4", features = ["test-utils"] }
+reth-transaction-pool = { git = "https://github.com/caudena/reth_for_BSC.git", rev = "3f88cf75a640838e5dd6a954979eeac776e21e27", features = ["test-utils"] }
 # `test-util` gives tests a paused clock (`start_paused`, `time::advance`), so timing invariants
 # can be asserted by ordering instead of racing a wall clock.
 tokio = { version = "1.44", features = ["full", "test-util"] }

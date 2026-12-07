@@ -15,6 +15,8 @@ use reth_bsc::{
 use std::path::PathBuf;
 use std::sync::Arc;
 
+use reth::rpc_ext::{EthBlockReceiptsTraceApiServer, EthBlockReceiptsTraceExt};
+
 // We use jemalloc for performance reasons
 #[cfg(all(feature = "jemalloc", unix))]
 #[global_allocator]
@@ -642,6 +644,11 @@ fn main() -> eyre::Result<()> {
                         );
                         ctx.modules.merge_if_module_configured(RethRpcModule::Eth, eth_config.into_rpc())?;
                         tracing::info!("Succeed to register eth_config (EIP-7910) API");
+
+                        tracing::info!("Start to register EthBlockReceiptsTrace RPC API...");
+                        let trace_api = EthBlockReceiptsTraceExt::new(ctx.registry.eth_api().clone());
+                        ctx.modules.merge_configured(trace_api.into_rpc())?;
+                        tracing::info!("Succeed to register EthBlockReceiptsTrace RPC API");
 
                         // Bind only after all RPC module registration succeeded, so a later merge
                         // error cannot leave a detached gRPC listener behind during failed startup.
